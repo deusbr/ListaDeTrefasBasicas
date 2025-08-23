@@ -28,8 +28,7 @@ ListaDeTrefasBasicas/
 ├── index.html          # Estrutura HTML principal
 ├── styles.css          # Estilos e responsividade
 ├── api.js              # Lógica JavaScript e integração com API
-└── .trae/
-    └── rules           # Configurações do projeto
+
 ```
 
 ## 📋 Como Usar
