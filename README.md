@@ -1,119 +1,52 @@
-# Lista de Tarefas Básicas
+# Basic To-Do List
 
-Uma aplicação web moderna para gerenciamento de tarefas pessoais, desenvolvida com JavaScript puro, HTML5 e CSS3. O projeto oferece funcionalidades completas de CRUD (Create, Read, Update, Delete) para tarefas, com modo offline integrado e interface responsiva.
+A personal task-management web application built with HTML5, CSS3, and vanilla JavaScript, offering full CRUD operations, REST API sync, and offline `localStorage` fallback.
 
-## 🚀 Funcionalidades
+## Features
 
-- ✅ **Criar tarefas** - Adicione novas tarefas com título e descrição
-- ✏️ **Editar tarefas** - Edite tarefas existentes com clique duplo ou botão de edição
-- ✅ **Marcar como concluída** - Toggle entre pendente e concluída
-- 🗑️ **Excluir tarefas** - Remove tarefas individuais
-- 🔍 **Filtrar tarefas** - Visualize todas, pendentes ou concluídas
-- 🧹 **Limpeza em massa** - Limpe todas as tarefas ou apenas as concluídas
-- 💾 **Modo offline** - Funciona com localStorage quando a API estiver indisponível
-- 📱 **Design responsivo** - Interface adaptável para desktop e mobile
+- **Create tasks** with title and description
+- **Edit tasks** via double-click or the edit button
+- **Toggle completion** between pending and completed states
+- **Delete tasks** individually or clear completed/all tasks in bulk
+- **Filter views** across All, Pending, and Completed tasks
+- **Offline mode** using `localStorage` fallback when the remote API is unreachable
+- **Responsive design** tailored for desktop and mobile viewports
 
-## 🛠️ Tecnologias Utilizadas
+## Tech Stack
 
-- **HTML5** - Estrutura semântica da aplicação
-- **CSS3** - Estilização moderna com gradientes e animações
-- **JavaScript ES6+** - Lógica da aplicação e manipulação do DOM
-- **Font Awesome** - Ícones para melhor experiência visual
-- **API REST** - Integração com backend para persistência de dados
+- **HTML5** — Semantic structure
+- **CSS3** — Gradients, transitions, and responsive media queries (500px mobile breakpoint)
+- **JavaScript (ES6+)** — DOM updates, state management, and REST API integration
+- **Font Awesome** — UI icons
 
-## 📁 Estrutura do Projeto
+## Project Structure
 
-```
+```text
 ListaDeTrefasBasicas/
-├── index.html          # Estrutura HTML principal
-├── styles.css          # Estilos e responsividade
-├── api.js              # Lógica JavaScript e integração com API
-
+├── index.html      # Main HTML layout
+├── styles.css      # Styling and responsiveness
+├── api.js          # Application logic and API/localStorage sync
+└── README.md       # Documentation
 ```
 
-## 📋 Como Usar
+## Quick Start
 
-1. **Instalar e executar**:
-   - Clone o repositório
-   - Abra o arquivo `index.html` em um navegador web moderno
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/deusbr/ListaDeTrefasBasicas.git
+   cd ListaDeTrefasBasicas
+   ```
+2. Open `index.html` in a modern browser.
 
-2. **Adicionar tarefas**:
-   - Digite o título da tarefa no campo de entrada
-   - Pressione Enter ou clique no botão "+"
+## API Configuration
 
-3. **Gerenciar tarefas**:
-   - Clique no círculo para marcar como concluída
-   - Clique no ícone de edição para modificar o texto
-   - Clique no ícone da lixeira para excluir
+By default, `api.js` connects to `https://task-manager-api-not39.vercel.app` with a 5-second request timeout and automatic `localStorage` fallback:
 
-4. **Filtrar visualização**:
-   - Use os botões "Todas", "Pendentes" ou "Concluídas"
+- `GET /tasks?sessionId=ID` — Fetch tasks
+- `POST /tasks?sessionId=ID` — Create task
+- `PUT /tasks/ID?sessionId=ID` — Update task
+- `DELETE /tasks/ID?sessionId=ID` — Delete task
 
-5. **Limpeza**:
-   - "Limpar Concluídas" remove apenas tarefas finalizadas
-   - "Limpar Todas" remove todas as tarefas
+## Author
 
-## 🔧 Configuração da API
-
-O projeto está configurado para usar uma API externa:
-- **URL da API**: `https://task-manager-api-not39.vercel.app`
-- **Fallback**: localStorage para modo offline
-- **Timeout**: 5 segundos para requisições
-
-### Endpoints utilizados:
-- `GET /tasks?sessionId=ID` - Buscar tarefas
-- `POST /tasks?sessionId=ID` - Criar tarefa
-- `PUT /tasks/ID?sessionId=ID` - Atualizar tarefa
-- `DELETE /tasks/ID?sessionId=ID` - Excluir tarefa
-
-## 💡 Características Técnicas
-
-### Modo Offline
-- Detecção automática de disponibilidade da API
-- Sincronização automática com localStorage
-- Funcionamento completo mesmo sem conexão
-
-### Responsividade
-- Layout adaptável para telas pequenas
-- Interface otimizada para dispositivos móveis
-- Breakpoint principal: 500px
-
-### Gestão de Estado
-- Gerenciamento local de estado com arrays JavaScript
-- Sincronização bidirecional entre API e localStorage
-- IDs únicos para tarefas locais e remotas
-
-## 🎨 Design
-
-- **Paleta de cores**: Gradientes roxo/azul (#667eea, #764ba2)
-- **Tipografia**: Segoe UI, Tahoma, Geneva, Verdana
-- **Animações**: Transições suaves e fade-in para novos elementos
-- **Ícones**: Font Awesome 6.4.0
-
-## 🌐 Compatibilidade
-
-- Navegadores modernos com suporte a ES6+
-- Chrome, Firefox, Safari, Edge (versões recentes)
-- Dispositivos móveis iOS e Android
-
-## 📱 Instruções Mobile
-
-- Interface totalmente responsiva
-- Toque para marcar/desmarcar tarefas
-- Swipe e toque para edição
-- Layout otimizado para telas pequenas
-
-## 🤝 Contribuição
-
-Contribuições são bem-vindas! Sinta-se à vontade para:
-- Reportar bugs
-- Sugerir melhorias
-- Enviar pull requests
-
-## 📄 Licença
-
-Este projeto está sob licença livre para uso pessoal e educacional.
-
----
-
-**Desenvolvido com ❤️ para gerenciamento eficiente de tarefas pessoais.**
+Emerson Almeida ([@deusbr](https://github.com/deusbr))
